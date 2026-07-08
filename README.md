@@ -4,8 +4,8 @@ HTTP Client Companion
 ===
 
 <!-- Marketplace badges (add the numeric plugin id once the plugin is published):
-[![Version](https://img.shields.io/jetbrains/plugin/v/PLUGIN_ID)](https://plugins.jetbrains.com/plugin/PLUGIN_ID)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/PLUGIN_ID)](https://plugins.jetbrains.com/plugin/PLUGIN_ID)
+[![Version](https://img.shields.io/jetbrains/plugin/v/32547-http-client-companion)](https://plugins.jetbrains.com/plugin/32547-http-client-companion)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/32547-http-client-companion)](https://plugins.jetbrains.com/plugin/32547-http-client-companion)
 -->
 
 **HTTP Client Companion** lets you edit and run `.http` requests in a Postman-like UI. Browse requests in a
